@@ -1,0 +1,170 @@
+txn_id,date,category,type,amount,wallet
+1,2026-07-01,Salary / Stipend,income,25000,Bank
+2,2026-07-05,Rent,expense,6000,Bank
+3,2026-07-05,Groceries,expense,1308,Cash
+4,2026-07-03,Food,expense,620,Cash
+5,2026-07-12,Food,expense,498,UPI
+6,2026-07-07,Learning,expense,238,UPI
+7,2026-07-14,Recharge & Bills,expense,370,UPI
+8,2026-07-18,Food,expense,417,UPI
+9,2026-07-19,Health,expense,226,UPI
+10,2026-07-21,Entertainment,expense,696,UPI
+11,2026-07-19,Learning,expense,606,UPI
+12,2026-07-02,Transport,expense,385,UPI
+13,2026-07-14,Groceries,expense,795,Cash
+14,2026-07-19,Food,expense,357,Cash
+15,2026-07-22,Health,expense,285,UPI
+16,2026-07-19,Learning,expense,854,UPI
+17,2026-07-04,Groceries,expense,1621,Cash
+18,2026-07-19,Food,expense,230,Cash
+19,2026-07-16,Transport,expense,448,Cash
+20,2026-07-25,Recharge & Bills,expense,620,Bank
+21,2026-07-15,Learning,expense,570,Bank
+22,2026-07-26,Transport,expense,192,Cash
+23,2026-07-08,Health,expense,183,Cash
+24,2026-07-17,Groceries,expense,1513,Bank
+25,2026-07-15,Entertainment,expense,394,Cash
+26,2026-07-04,Food,expense,462,Bank
+27,2026-07-25,Transport,expense,275,UPI
+28,2026-07-14,Recharge & Bills,expense,339,Cash
+29,2026-08-01,Salary / Stipend,income,25000,Bank
+30,2026-08-05,Rent,expense,6000,Bank
+31,2026-08-25,Food,expense,485,Cash
+32,2026-08-27,Health,expense,421,Bank
+33,2026-08-12,Entertainment,expense,608,Cash
+34,2026-08-15,Health,expense,170,UPI
+35,2026-08-16,Groceries,expense,1927,Cash
+36,2026-08-02,Food,expense,574,Cash
+37,2026-08-21,Groceries,expense,1683,Cash
+38,2026-08-15,Health,expense,391,Cash
+39,2026-08-22,Recharge & Bills,expense,654,UPI
+40,2026-08-12,Recharge & Bills,expense,471,Cash
+41,2026-08-16,Food,expense,230,UPI
+42,2026-08-10,Health,expense,232,Cash
+43,2026-08-13,Transport,expense,300,Bank
+44,2026-08-06,Food,expense,429,Bank
+45,2026-08-09,Learning,expense,1104,UPI
+46,2026-08-14,Health,expense,984,Cash
+47,2026-08-23,Groceries,expense,1350,Bank
+48,2026-08-13,Entertainment,expense,336,UPI
+49,2026-08-06,Food,expense,277,UPI
+50,2026-08-08,Entertainment,expense,112,Bank
+51,2026-08-19,Health,expense,286,Bank
+52,2026-08-01,Groceries,expense,798,Bank
+53,2026-08-12,Learning,expense,824,Cash
+54,2026-08-05,Groceries,expense,1914,Cash
+55,2026-08-21,Learning,expense,892,Cash
+56,2026-08-15,Food,expense,660,Cash
+57,2026-09-01,Salary / Stipend,income,25000,Bank
+58,2026-09-05,Rent,expense,6000,Bank
+59,2026-09-18,Health,expense,501,Bank
+60,2026-09-13,Recharge & Bills,expense,405,Bank
+61,2026-09-13,Entertainment,expense,163,UPI
+62,2026-09-07,Food,expense,425,UPI
+63,2026-09-11,Food,expense,507,UPI
+64,2026-09-01,Food,expense,490,UPI
+65,2026-09-04,Learning,expense,1171,Bank
+66,2026-09-01,Learning,expense,272,UPI
+67,2026-09-13,Learning,expense,352,Cash
+68,2026-09-12,Groceries,expense,1733,Bank
+69,2026-09-04,Recharge & Bills,expense,417,Bank
+70,2026-09-16,Recharge & Bills,expense,794,Bank
+71,2026-09-05,Food,expense,252,Cash
+72,2026-09-24,Groceries,expense,1042,Bank
+73,2026-09-23,Health,expense,265,Cash
+74,2026-09-07,Food,expense,686,Cash
+75,2026-09-05,Groceries,expense,1913,Cash
+76,2026-09-25,Food,expense,470,Bank
+77,2026-09-28,Entertainment,expense,193,Cash
+78,2026-09-09,Health,expense,630,Bank
+79,2026-09-12,Transport,expense,495,UPI
+80,2026-09-18,Learning,expense,997,Cash
+81,2026-09-21,Groceries,expense,956,Cash
+82,2026-09-26,Health,expense,876,UPI
+83,2026-09-08,Health,expense,937,Bank
+84,2026-09-26,Entertainment,expense,332,UPI
+85,2026-10-01,Salary / Stipend,income,25000,Bank
+86,2026-10-05,Rent,expense,6000,Bank
+87,2026-10-16,Learning,expense,564,Cash
+88,2026-10-01,Food,expense,604,Bank
+89,2026-10-09,Recharge & Bills,expense,497,Cash
+90,2026-10-12,Learning,expense,657,Cash
+91,2026-10-12,Groceries,expense,664,UPI
+92,2026-10-08,Food,expense,440,UPI
+93,2026-10-07,Groceries,expense,1488,Cash
+94,2026-10-27,Learning,expense,201,Bank
+95,2026-10-12,Entertainment,expense,186,Cash
+96,2026-10-13,Food,expense,600,Cash
+97,2026-10-07,Health,expense,589,UPI
+98,2026-10-26,Recharge & Bills,expense,639,UPI
+99,2026-10-24,Health,expense,505,Bank
+100,2026-10-24,Recharge & Bills,expense,385,Cash
+101,2026-10-06,Transport,expense,165,UPI
+102,2026-10-19,Transport,expense,338,Cash
+103,2026-10-20,Transport,expense,405,Bank
+104,2026-10-12,Entertainment,expense,259,Cash
+105,2026-10-05,Learning,expense,221,UPI
+106,2026-10-24,Health,expense,765,UPI
+107,2026-10-24,Learning,expense,1156,UPI
+108,2026-10-28,Recharge & Bills,expense,498,UPI
+109,2026-10-09,Food,expense,308,Bank
+110,2026-10-08,Learning,expense,982,Cash
+111,2026-10-09,Groceries,expense,1614,Bank
+112,2026-10-05,Health,expense,162,Cash
+113,2026-11-01,Salary / Stipend,income,25000,Bank
+114,2026-11-05,Rent,expense,6000,Bank
+115,2026-11-15,Groceries,expense,1856,Cash
+116,2026-11-17,Health,expense,530,Cash
+117,2026-11-18,Transport,expense,177,Cash
+118,2026-11-01,Learning,expense,1093,Bank
+119,2026-11-06,Health,expense,723,UPI
+120,2026-11-26,Health,expense,253,UPI
+121,2026-11-16,Transport,expense,416,Cash
+122,2026-11-18,Food,expense,231,Bank
+123,2026-11-17,Entertainment,expense,643,Cash
+124,2026-11-26,Recharge & Bills,expense,407,Cash
+125,2026-11-08,Food,expense,297,Bank
+126,2026-11-25,Food,expense,250,Cash
+127,2026-11-18,Recharge & Bills,expense,327,UPI
+128,2026-11-11,Recharge & Bills,expense,816,Cash
+129,2026-11-07,Learning,expense,909,Bank
+130,2026-11-17,Recharge & Bills,expense,845,Bank
+131,2026-11-08,Learning,expense,915,Cash
+132,2026-11-18,Groceries,expense,914,Bank
+133,2026-11-14,Transport,expense,162,Bank
+134,2026-11-11,Recharge & Bills,expense,373,Cash
+135,2026-11-14,Transport,expense,137,UPI
+136,2026-11-10,Entertainment,expense,225,UPI
+137,2026-11-21,Entertainment,expense,474,UPI
+138,2026-11-05,Groceries,expense,1457,UPI
+139,2026-11-04,Entertainment,expense,507,Bank
+140,2026-11-22,Transport,expense,214,UPI
+141,2026-12-01,Salary / Stipend,income,25000,Bank
+142,2026-12-05,Rent,expense,6000,Bank
+143,2026-12-14,Entertainment,expense,627,Bank
+144,2026-12-14,Groceries,expense,900,Bank
+145,2026-12-03,Groceries,expense,1978,Bank
+146,2026-12-11,Food,expense,483,Bank
+147,2026-12-23,Recharge & Bills,expense,317,Bank
+148,2026-12-17,Groceries,expense,1777,Bank
+149,2026-12-03,Learning,expense,315,UPI
+150,2026-12-03,Food,expense,335,Bank
+151,2026-12-25,Food,expense,292,Bank
+152,2026-12-05,Health,expense,939,Bank
+153,2026-12-22,Health,expense,938,Bank
+154,2026-12-05,Recharge & Bills,expense,848,Cash
+155,2026-12-16,Learning,expense,917,Bank
+156,2026-12-09,Food,expense,229,Cash
+157,2026-12-14,Transport,expense,137,Bank
+158,2026-12-21,Food,expense,245,Bank
+159,2026-12-20,Food,expense,638,UPI
+160,2026-12-09,Food,expense,641,UPI
+161,2026-12-01,Recharge & Bills,expense,646,Cash
+162,2026-12-09,Recharge & Bills,expense,431,UPI
+163,2026-12-23,Learning,expense,444,UPI
+164,2026-12-09,Transport,expense,125,UPI
+165,2026-12-10,Transport,expense,421,Bank
+166,2026-12-25,Learning,expense,410,Bank
+167,2026-12-17,Recharge & Bills,expense,481,Bank
+168,2026-12-26,Groceries,expense,537,Bank
+6,2026-07-07,Learning,expense,238,UPI
